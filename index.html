@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Abishek | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+
+    <nav>
+
+      <h1 class="logo">Abishek</h1>
+
+      <ul class="nav-links">
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#projects">Projects</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- Hero Section -->
+
+  <section class="hero">
+
+    <img src="https://i.ibb.co/2rw3Pjs/your-photo.jpg" alt="Abishek" class="profile-img">
+
+    <h2>Hello, I'm <span>Abishek</span></h2>
+
+    <p>A passionate Web Developer</p>
+
+    <button onclick="showMessage()">Say Hi 👋</button>
+
+  </section>
+
+  <!-- About Section -->
+
+  <section id="about" class="about">
+
+    <h2>About Me</h2>
+
+    <p>
+
+      I'm Abishek, a web developer passionate about creating clean, modern, and
+
+      user-friendly websites. I enjoy learning new technologies and improving my skills.
+
+    </p>
+
+  </section>
+
+  <!-- Projects Section -->
+
+  <section id="projects" class="projects">
+
+    <h2>Projects</h2>
+
+    <div class="project-card">
+
+      <h3>Portfolio Website</h3>
+
+      <p>A personal portfolio to showcase my skills and projects.</p>
+
+    </div>
+
+    <div class="project-card">
+
+      <h3>Task Manager App</h3>
+
+      <p>A simple to-do list app built with JavaScript.</p>
+
+    </div>
+
+  </section>
+  <!-- PPT Button Section -->
+<section class="ppt-view">
+  <h2>View My PPT</h2>
+  <div class="ppt-button-wrapper">
+    <a href="https://docs.google.com/presentation/d/1K9XrlKLC-lrDFxDHg8ws8XEDql4MUCruY0a0TW37A30/edit?usp=drivesdk" target="_blank">
+      <button class="ppt-button">View My PPT 📽️</button>
+    </a>
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+
+  <section id="contact" class="contact">
+
+    <h2>Contact Me</h2>
+
+    <form onsubmit="submitForm(event)">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send</button>
+
+    </form>
+
+    <p id="formMessage"></p>
+
+  </section>
+
+  <footer>
+
+    <p>© 2025 Abishek. All Rights Reserved.</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,335 @@
+/* General Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: "Poppins", sans-serif;
+
+}
+
+body {
+
+  background: #121212;
+
+  color: #e0e0e0;
+
+  line-height: 1.6;
+
+}
+
+/* Navbar */
+
+header {
+
+  background: #1f1f1f;
+
+  padding: 15px 30px;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 10;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+.logo {
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+  color: #00e5ff;
+
+}
+
+.nav-links {
+
+  list-style: none;
+
+  display: flex;
+
+  gap: 20px;
+
+}
+
+.nav-links a {
+
+  color: #e0e0e0;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+
+}
+
+.nav-links a:hover {
+
+  color: #00e5ff;
+
+  text-shadow: 0 0 10px #00e5ff;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+  text-align: center;
+
+  padding: 100px 20px;
+
+  background: linear-gradient(135deg, #1a237e, #0d47a1);
+
+  color: white;
+
+}
+
+.hero h2 {
+
+  font-size: 42px;
+
+}
+
+.hero span {
+
+  color: #00e5ff;
+
+  text-shadow: 0 0 8px #00e5ff;
+
+}
+
+.hero button {
+
+  margin-top: 20px;
+
+  padding: 12px 24px;
+
+  background: #00e5ff;
+
+  color: #121212;
+
+  border: none;
+
+  cursor: pointer;
+
+  border-radius: 30px;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+
+}
+
+.hero button:hover {
+
+  background: #00bcd4;
+
+  transform: scale(1.05);
+
+}
+
+/* Profile Image */
+
+.profile-img {
+
+  width: 200px;
+
+  height: 200px;
+
+  border-radius: 50%;
+
+  border: 5px solid #00e5ff;
+
+  margin-bottom: 20px;
+
+  object-fit: cover;
+
+  box-shadow: 0 0 20px #00e5ff;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 70px 20px;
+
+  max-width: 1000px;
+
+  margin: auto;
+
+}
+
+h2 {
+
+  margin-bottom: 20px;
+
+  text-align: center;
+
+  color: #00e5ff;
+
+  text-shadow: 0 0 8px #00e5ff;
+
+}
+
+/* Projects */
+
+.projects {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 25px;
+
+}
+
+.project-card {
+
+  background: #1f1f1f;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+
+  transition: 0.3s;
+
+}
+
+.project-card:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 0 20px #00e5ff;
+
+}
+
+/* Contact */
+
+form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+  max-width: 500px;
+
+  margin: auto;
+
+}
+
+form input, form textarea {
+
+  padding: 12px;
+
+  border: 1px solid #333;
+
+  border-radius: 8px;
+
+  background: #1f1f1f;
+
+  color: #fff;
+
+}
+
+form button {
+
+  background: #00e5ff;
+
+  color: #121212;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+
+}
+
+form button:hover {
+
+  background: #00bcd4;
+
+  transform: scale(1.05);
+
+}
+
+#formMessage {
+
+  margin-top: 15px;
+
+  text-align: center;
+
+  font-weight: bold;
+
+  color: #00e676;
+
+}
+
+/* Footer */
+
+footer {
+
+  background: #1f1f1f;
+
+  color: #aaa;
+
+  text-align: center;
+
+  padding: 15px;
+
+  margin-top: 30px;
+
+}
+/* PPT Button Section */
+.ppt-view {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.ppt-button-wrapper {
+  margin-top: 20px;
+}
+
+.ppt-button {
+  padding: 12px 24px;
+  background-color: #00e5ff;
+  color: #121212;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: bold;
+}
+
+.ppt-button:hover {
+  background-color: #00bcd4;
+  transform: scale(1.05);
+}
